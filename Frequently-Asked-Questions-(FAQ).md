@@ -1,5 +1,5 @@
 #### Questions for FunVIP
-Q. I have questions or found errors to report. Where can I report them?
+Q. I have questions or found errors to report. Where can I report them?  
 A. Use [Issues tab](https://github.com/Changwanseo/FunVIP/issues) or send me an email. If your questions are important, or can be easily occured, it will be added to this FAQ session
 
 #### FAQ for FunVIP installation on Windows
