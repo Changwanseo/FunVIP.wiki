@@ -18,3 +18,18 @@ A. (2024. 07. 11 update) Use FunVIP version equal or higher than 0.3.23.3
 #### FAQ for FunVIP installation on Mac
 Q. Is there any plans to support Apple Silicon Mac in native mode?  
 A. There are so many dependencies correlated to FunVIP installation. We are waiting for all dependencies being solved. 
+
+
+#### FAQ for FunVIP errors on Linux
+Q. I've got this qt error. What should I do?
+```
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, wayland-egl, wayland, wayland-xcomposite-egl, wayland-xcomposite-glx, webgl, xcb.
+```
+A. This is a temporary solution and requires sudo. We're currently looking for other solution
+```
+sudo apt update
+sudo apt install qt5-default libxcb-xinerama0-dev
+```
