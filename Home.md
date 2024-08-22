@@ -1,4 +1,4 @@
-Welcome to the FunIP wiki!
+Welcome to the FunVIP wiki!
 
 FunVIP is a pipeline to automate identification and validation processes of fungal identification with phylogenetic analysis. 
 
