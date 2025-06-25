@@ -33,3 +33,16 @@ A. This is a temporary solution and requires sudo. We're currently looking for o
 sudo apt update
 sudo apt install qt5-default libxcb-xinerama0-dev
 ```
+#### Some gene trees are missing
+First, see {RUNNAME}/05_Alignment/failed directory
+If your alignment is there, it means that there exists sequence with non-overlapping regions, like this
+![image](https://github.com/user-attachments/assets/ece470eb-46ca-405e-b14c-5492f429be20)
+
+If so, remove the sequence with unmatching regions, so that at least one column should be overlapping over alignment
+
+If you are using Geneious, you can easily detect with right click -> sort -> By Alignment length
+
+![image](https://github.com/user-attachments/assets/5fc7a05a-1810-436d-a63b-360276363ef0)
+![image](https://github.com/user-attachments/assets/3efef765-0e7f-4e63-9c44-648d2c58f13d)
+
+
